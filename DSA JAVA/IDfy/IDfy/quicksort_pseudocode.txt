@@ -1,0 +1,17 @@
+function quicksort(array)
+    if length(array) <= 1
+        return array
+    pivot = array[length(array) / 2]
+    left = []
+    right = []
+    for each element in array
+        if element < pivot
+            left.append(element)
+        else if element > pivot
+            right.append(element)
+    return quicksort(left) + [pivot] + quicksort(right)
+
+Complexity Analysis:
+- Best Case: O(n log n)
+- Average Case: O(n log n)
+- Worst Case: O(n^2) (occurs when the smallest or largest element is always chosen as the pivot)

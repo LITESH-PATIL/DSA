@@ -1,0 +1,18 @@
+Memory Allocation:
+- Arrays: Fixed size, allocated in contiguous memory. Once declared, the size cannot be changed.
+- Linked Lists: Dynamic size, allocated in non-contiguous memory. Can grow and shrink as needed.
+
+Access Time:
+- Arrays: O(1) time complexity for accessing elements using an index.
+- Linked Lists: O(n) time complexity for accessing elements, as traversal from the head is required.
+
+Insertion and Deletion:
+- Arrays: O(n) time complexity for insertion and deletion, as elements may need to be shifted.
+- Linked Lists: O(1) time complexity for insertion and deletion if the position is known (e.g., at the head or tail).
+
+Use Cases:
+- Arrays: Suitable for scenarios where the size is known in advance and fast access is required.
+- Linked Lists: Ideal for applications where frequent insertions and deletions occur, and the size may change dynamically.
+
+Conclusion:
+Both data structures have their advantages and disadvantages. The choice between using an array or a linked list depends on the specific requirements of the application, such as memory usage, access speed, and the frequency of insertions and deletions.
